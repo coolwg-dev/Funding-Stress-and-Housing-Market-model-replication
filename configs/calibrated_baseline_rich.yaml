@@ -1,0 +1,19 @@
+horizon_months: 120
+shocks:
+  fed_impulse:
+    mode: constant
+    value: 0.0
+  capital_impulse:
+    mode: constant
+    value: 0.0
+parameters:
+  rho_i: 0.01967472589595476
+  i_star: 0.02094997821359352
+  phi_fed: 0.4
+  phi_capital: 0.35
+  sigma_i: 0.003073602061185885
+  stress_listings_linear: true
+  delta_h: 0.35
+  rho_s: 0.25
+  rho_p: 0.2
+  ema_lambda: 0.12

@@ -1,0 +1,30 @@
+# Baseline: mild noise, no sustained external shocks
+horizon_months: 120
+
+shocks:
+  fed_impulse:
+    mode: constant
+    value: 0.0
+  capital_impulse:
+    mode: constant
+    value: 0.0
+
+parameters:
+  rho_i: 0.35
+  i_star: 0.02
+  phi_fed: 0.4
+  phi_capital: 0.35
+  sigma_i: 0.0008
+  stress_listings_linear: true
+  delta_h: 0.35
+  rho_s: 0.25
+  rho_p: 0.2
+  ema_lambda: 0.12
+  # Optional safeguards and hooks. Here we enable a modest price floor and
+  # volume floor / inertia to avoid pathological collapses while keeping
+  # dynamics close to the original baseline.
+  price_floor: 80.0
+  volume_floor: 2.5
+  volume_inertia_lambda: 0.4
+  listings_supply_gamma: 0.0
+  listings_supply_ref: 1.0

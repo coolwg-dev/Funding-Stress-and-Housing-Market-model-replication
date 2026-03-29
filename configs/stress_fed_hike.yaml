@@ -1,0 +1,19 @@
+# Stress: Fed path proxy ramps into local funding pressure (months 24–48)
+horizon_months: 120
+
+shocks:
+  fed_impulse:
+    mode: ramp
+    start_month: 24
+    end_month: 48
+    from: 0.0
+    to: 1.0
+  capital_impulse:
+    mode: constant
+    value: 0.0
+
+parameters:
+  rho_i: 0.38
+  phi_fed: 0.55
+  phi_capital: 0.3
+  sigma_i: 0.001
